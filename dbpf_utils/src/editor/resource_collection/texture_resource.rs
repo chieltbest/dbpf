@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Chiel Douwes
+// SPDX-FileCopyrightText: 2027 Chiel Douwes
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -406,12 +406,12 @@ impl Editor for TextureResource {
 				),
 				(
 					TextureFormat::Alpha,
-					"Raw8Bit/Transparency\n\
+					"ExtRaw8Bit/Transparency\n\
 			Used for shadows, lights, and specular maps",
 				),
 				(
 					TextureFormat::Grayscale,
-					"ExtRaw8Bit\n\
+					"Raw8Bit\n\
 			Used for bump maps",
 				),
 				(
