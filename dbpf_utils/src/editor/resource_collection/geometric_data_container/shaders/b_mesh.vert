@@ -1,5 +1,5 @@
 #version 300 es
-precision mediump float;
+precision highp float;
 
 // SPDX-FileCopyrightText: 2025 Chiel Douwes
 //
