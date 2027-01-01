@@ -78,7 +78,8 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions-rust-lang/setup-rust-toolchain@v1
       - name: Install cargo packager
-        run: cargo install --locked cargo-packager
+        # temporary update to the git rev that fixes the executable permissions
+        run: cargo install --locked cargo-packager --git https://github.com/crabnebula-dev/cargo-packager --rev d3a520ef0e3ddc4325cefa982ed5fd7322484354
       - name: Build Images
         env: # Or as an environment variable
           CARGO_PACKAGER_SIGN_PRIVATE_KEY: ${{ secrets.UPDATER_KEY }}
